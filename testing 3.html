@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Testing Feedback Form</title>
+
+  <style>
+    body {
+      background-color: #1c6d70;
+      font-family: "Courier New", monospace;
+      color: white;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .feedback-form {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h2 {
+      font-size: 36px;
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    label {
+      display: block;
+      margin-top: 12px;
+    }
+
+    input[type="text"],
+    input[type="date"],
+    textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 5px;
+      font-family: "Courier New", monospace;
+    }
+
+    textarea {
+      height: 80px;
+    }
+
+    .rating label {
+      display: inline-block;
+      margin-right: 10px;
+    }
+
+    hr {
+      margin: 25px 0;
+      border: 1px solid white;
+    }
+
+    input[type="submit"] {
+      margin-top: 20px;
+      padding: 10px;
+      font-size: 16px;
+      font-family: "Courier New", monospace;
+      cursor: pointer;
+    }
+
+    .form-note {
+      margin-top: 40px;
+      font-size: 20px;
+      font-weight: bold;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <form class="feedback-form" action="https://formspree.io/f/xojjlbnr" method="POST">
+
+    <h2>Website User Testing Feedback Form</h2>
+
+    <label>Tester Name:</label>
+    <input type="text" name="tester_name">
+
+    <label>Date:</label>
+    <input type="date" name="date">
+
+    <label>Browser Used:</label>
+    <label><input type="checkbox" name="browser[]" value="Chrome"> Chrome</label>
+    <label><input type="checkbox" name="browser[]" value="Edge"> Edge</label>
+    <label><input type="checkbox" name="browser[]" value="Firefox"> Firefox</label>
+    <label><input type="checkbox" name="browser[]" value="Safari"> Safari</label>
+
+    <hr>
+
+    <h3>1. Appearance and Accessibility</h3>
+
+    <label>Rate appearance (1 = Poor, 5 = Excellent):</label>
+    <div class="rating">
+      <label><input type="radio" name="appearance" value="1">1</label>
+      <label><input type="radio" name="appearance" value="2">2</label>
+      <label><input type="radio" name="appearance" value="3">3</label>
+      <label><input type="radio" name="appearance" value="4">4</label>
+      <label><input type="radio" name="appearance" value="5">5</label>
+    </div>
+
+    <label>Is the text easy to read?</label>
+    <label><input type="radio" name="text_readable" value="Yes"> Yes</label>
+    <label><input type="radio" name="text_readable" value="No"> No</label>
+
+    <textarea name="appearance_comments" placeholder="Comments"></textarea>
+
+    <hr>
+
+    <h3>2. Navigation</h3>
+
+    <label>Rate ease of navigation:</label>
+    <div class="rating">
+      <label><input type="radio" name="navigation" value="1">1</label>
+      <label><input type="radio" name="navigation" value="2">2</label>
+      <label><input type="radio" name="navigation" value="3">3</label>
+      <label><input type="radio" name="navigation" value="4">4</label>
+      <label><input type="radio" name="navigation" value="5">5</label>
+    </div>
+
+    <label>Are menu buttons clear?</label>
+    <label><input type="radio" name="menu_clear" value="Yes"> Yes</label>
+    <label><input type="radio" name="menu_clear" value="No"> No</label>
+
+    <label>Do hover effects give good feedback?</label>
+    <label><input type="radio" name="hover_feedback" value="Yes"> Yes</label>
+    <label><input type="radio" name="hover_feedback" value="No"> No</label>
+
+    <textarea name="navigation_comments" placeholder="Comments"></textarea>
+
+    <hr>
+
+    <h3>3. Layout and Responsiveness</h3>
+
+    <label>Rate layout responsiveness:</label>
+    <div class="rating">
+      <label><input type="radio" name="layout" value="1">1</label>
+      <label><input type="radio" name="layout" value="2">2</label>
+      <label><input type="radio" name="layout" value="3">3</label>
+      <label><input type="radio" name="layout" value="4">4</label>
+      <label><input type="radio" name="layout" value="5">5</label>
+    </div>
+
+    <label>Is content readable on smaller screens?</label>
+    <label><input type="radio" name="responsive_readable" value="Yes"> Yes</label>
+    <label><input type="radio" name="responsive_readable" value="No"> No</label>
+
+    <textarea name="layout_comments" placeholder="Comments"></textarea>
+
+    <hr>
+
+    <h3>4. Content</h3>
+
+    <label>Rate content quality:</label>
+    <div class="rating">
+      <label><input type="radio" name="content" value="1">1</label>
+      <label><input type="radio" name="content" value="2">2</label>
+      <label><input type="radio" name="content" value="3">3</label>
+      <label><input type="radio" name="content" value="4">4</label>
+      <label><input type="radio" name="content" value="5">5</label>
+    </div>
+
+    <label>Are images and text clear?</label>
+    <label><input type="radio" name="images_clear" value="Yes"> Yes</label>
+    <label><input type="radio" name="images_clear" value="No"> No</label>
+
+    <label>Is anything distracting?</label>
+    <label><input type="radio" name="distracting" value="Yes"> Yes</label>
+    <label><input type="radio" name="distracting" value="No"> No</label>
+
+    <textarea name="content_comments" placeholder="Comments"></textarea>
+
+    <hr>
+
+    <h3>5. Overall Experience</h3>
+
+    <label>Overall rating:</label>
+    <div class="rating">
+      <label><input type="radio" name="overall" value="1">1</label>
+      <label><input type="radio" name="overall" value="2">2</label>
+      <label><input type="radio" name="overall" value="3">3</label>
+      <label><input type="radio" name="overall" value="4">4</label>
+      <label><input type="radio" name="overall" value="5">5</label>
+    </div>
+
+    <textarea name="likes" placeholder="What did you like most?"></textarea>
+    <textarea name="improvements" placeholder="What would you improve?"></textarea>
+
+    <input type="submit" value="Submit Feedback">
+
+  </form>
+
+  <p class="form-note">
+    The feedback form uses an online form-handling service called Formspree to collect and email user responses, allowing effective evaluation across different browsers and devices.
+  </p>
+
+</body>
+</html>
+<a href="index.html" style="color: white; font-size: 18px; font-weight: bold;">
+  Homepage
+</a>
